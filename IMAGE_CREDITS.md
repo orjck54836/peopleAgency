@@ -195,3 +195,41 @@ Unsplash License（可免費商用、不強制標示作者）。這批特別確�
 - 教室那張不是日本實拍，是中性的空教室場景；桌椅形式與日本語言學校不同。
 - 確定申告刻意避開任何國家的實際稅表（尤其是美國表格），用中性的計算機與報表照，避免內容誤導。
 - 加班那張是日本實拍的夜間辦公大樓，無可辨識人臉；招牌文字極小，不構成品牌識別。
+
+## 2026-11-30 新增的四篇
+
+全部取自 Unsplash（免費授權，非 Unsplash+），下載時以 `w=1600&h=900&fit=crop&crop=entropy` 統一裁成 1600×900。
+
+| 文章 | 檔案 | 攝影者 | 原圖 |
+|------|------|--------|------|
+| 在留卡手續 | `public/images/information/japan-residence-card-procedures/1.jpg`（京都府廳舊本館的課別吊牌與走廊） | Ryuta | https://unsplash.com/photos/sign-for-higher-education-department-in-hallway-G5pcC7es7Us |
+| 留學生國民健康保險 | `public/images/information/japan-student-health-insurance/1.jpg`（大阪街道，右側是藥局的「くすり」招牌） | Vincent Wong | https://unsplash.com/photos/a-street-in-a-japanese-city-with-buildings-and-vehicles-YtBtfTrrT04 |
+| 失業給付 | `public/images/information/japan-unemployment-insurance/1.jpg`（傍晚仍亮著燈的玻璃帷幕辦公大樓） | Hiroya Nakashima | https://unsplash.com/photos/modern-glass-skyscraper-illuminated-at-dusk-gTIoMa7mvTc |
+| 年金脫退一時金 | `public/images/information/japan-pension-lump-sum-withdrawal/1.jpg`（機窗外的機翼與日本市區） | Ivan Akimenko | https://unsplash.com/photos/white-airplane-wing-dbqR6CU7t2Y |
+
+備註：
+
+- 在留卡那張是京都府廳的官廳走廊，吊牌寫的是「高校教育課」，屬於公家機關的通用場景；遠處有一名路人的背影，沒有可辨識的臉。
+- 國保那張的藥局招牌只有「くすり」與綠十字，是通用的藥局標示，不是特定連鎖品牌；路上行人距離很遠。
+- 失業給付那張是中性的辦公大樓，無招牌、無人臉。
+- 脫退一時金那張機翼上只有機身註冊編號（JA2230），沒有航空公司的商標。
+- 原本挑的四張（旅行印章手帳、木村齒科招牌、CASIO 計算機、成田出發大廳）都因為有品牌或特定店名／廣告而換掉。
+
+## 2026-12-03 新增的四篇（永住主題）
+
+全部取自 Unsplash（免費授權，非 Unsplash+），下載時以 `w=1600&h=900&fit=crop&crop=entropy` 統一裁成 1600×900。
+
+| 文章 | 檔案 | 攝影者 | 原圖 |
+|------|------|--------|------|
+| 留學生到永住的年數 | `public/images/information/japan-permanent-residency-student-route/1.jpg`（東京大學駒場 II 校區的正門與鐘塔） | Monineath Horn | https://unsplash.com/photos/university-entrance-with-clock-tower-and-trees-HVz22F5QLJo |
+| 永住與繳納記錄 | `public/images/information/japan-permanent-residency-payment-records/1.jpg`（桌上的收支記錄表、筆記本與筆） | NORTHFOLK | https://unsplash.com/photos/finance-tracker-planner-with-budget-sheets-Ok76F6yW2iA |
+| 永住許可申請條件 | `public/images/information/japan-permanent-residency-requirements/1.jpg`（夜間打燈的國會議事堂與前景樹影） | blue soda | https://unsplash.com/photos/illuminated-building-at-night-with-trees-in-foreground-ZQIjvdsFim0 |
+| 高度專門職與永住 | `public/images/information/japan-highly-skilled-permanent-residency/1.jpg`（綠樹上方的新宿高樓群天際線） | Stefan Szankowski | https://unsplash.com/photos/tokyo-skyline-above-dense-forest-canopy-4N0xEHsY2VE |
+
+備註：
+
+- 東大那張遠處有兩名路人的身影，距離遠、無可辨識的臉；校門口的公告欄文字極小。
+- 收支記錄表那張是通用文具，表格是英文的預算表，無品牌標示。
+- 國會議事堂是公共建築、非商業品牌；右側牆面的「国会内郵便局 POST OFFICE」是公家設施的指示牌，字很小。
+- 新宿天際線那張是純建築遠景，無招牌、無人臉。
+- 原本挑的兩張（日本郵便的紅色郵筒、從東京鐵塔俯瞰的港區市景）都因為出現 JP POST 與保險公司的屋頂標誌而換掉。
