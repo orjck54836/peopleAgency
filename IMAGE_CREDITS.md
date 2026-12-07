@@ -233,3 +233,22 @@ Unsplash License（可免費商用、不強制標示作者）。這批特別確�
 - 國會議事堂是公共建築、非商業品牌；右側牆面的「国会内郵便局 POST OFFICE」是公家設施的指示牌，字很小。
 - 新宿天際線那張是純建築遠景，無招牌、無人臉。
 - 原本挑的兩張（日本郵便的紅色郵筒、從東京鐵塔俯瞰的港區市景）都因為出現 JP POST 與保險公司的屋頂標誌而換掉。
+
+## 2026-12-08 新增的四篇（日文學習與職場口說）
+
+全部取自 Unsplash（免費授權，非 Unsplash+），下載時以 `w=1600&h=900&fit=crop&crop=entropy` 統一裁成 1600×900。
+
+| 文章 | 檔案 | 攝影者 | 原圖 |
+|------|------|--------|------|
+| 日文聽力怎麼練 | `public/images/information/japanese-listening-practice/1.jpg`（地鐵月台上戴耳機的背影） | Georgi Kalaydzhiev | https://unsplash.com/photos/person-wearing-headphones-from-behind-l16OjjNeGYk |
+| 日文單字怎麼背 | `public/images/information/japanese-vocabulary-memorization/1.jpg`（浮世繪《神奈川沖浪裏》封面的筆記本平拍） | Dee | https://unsplash.com/photos/a-notebook-with-a-picture-of-the-great-wave-on-it-VoobIezlgSk |
+| 職場日文自學 | `public/images/information/workplace-japanese-self-study/1.jpg`（玻璃隔間的空會議室） | Mateusz Zatorski | https://unsplash.com/photos/a-room-with-a-desk-and-chairs-in-front-of-a-large-window-wN9oyogyjQc |
+| 面試前一週的口說準備 | `public/images/information/japan-interview-speaking-prep/1.jpg`（面對面的兩張椅子與小桌） | Linh Quach | https://unsplash.com/photos/two-chairs-and-a-table-against-textured-wall-zA9DsyvTPY4 |
+
+備註：
+
+- 耳機那張只拍到後腦，無可辨識的臉；耳機上沒有品牌標示。
+- 筆記本封面是葛飾北齋的《神奈川沖浪裏》，屬於公共領域的浮世繪，不是品牌圖樣。
+- 會議室那張沒有人，白板上的字極小、無法辨讀；桌上有一張很小的桌卡，距離遠看不出名稱。
+- 椅子那張原本的場景是咖啡店的角落，無招牌、無人臉，拿來當面試的對坐場面。
+- 這次換掉的有：東京街頭的上班族與電車內的乘客（都有可辨識人臉）、擺滿雜誌與飲料的書桌（書名與包裝可辨識）、牆上掛著球場照片的會議室。
