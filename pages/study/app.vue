@@ -111,7 +111,7 @@ useHead({
 const faqs = [
   {
     q: '要不要錢？',
-    a: '下載免費，所有課程、讀物、五十音、單字複習和排行榜也都免費。付費方案買的只有 AI 會話和雲端語音的用量，免費版每天也有 5 次 AI 會話可以用。',
+    a: '下載免費，所有課程、讀物、五十音、單字複習和排行榜也都免費，已經免費的內容不會改成付費。付費方案是多拿 AI 會話和雲端語音的用量，再加上訂閱者才看得到的會員專區（單字圖鑑），免費版每天也有 5 次 AI 會話可以用。',
   },
   {
     q: '適合什麼程度？',
@@ -582,12 +582,12 @@ onBeforeUnmount(() => observers.forEach((o) => o.disconnect()))
           <header class="hg-sec-head" data-rv>
             <span class="hg-ja" lang="ja">プラン</span>
             <h2>課程全部免費</h2>
-            <p>付費買的只有 AI 會話和雲端語音的用量。想多練口說的時候再升級就好。</p>
+            <p>免費的內容不會改成付費，付費是多拿 AI 會話和雲端語音的用量，再加上訂閱者才看得到的會員專區。想多練口說的時候再升級就好。</p>
           </header>
 
           <div class="hg-free-banner" data-rv>
-            <h3>三種方案都包含全部內容</h3>
-            <p>83 個主題的所有課程、日文小品、五十音、單字本與複習、排行榜，不管哪個方案都能用。</p>
+            <h3>三種方案都包含全部課程內容</h3>
+            <p>83 個主題的所有課程、日文小品、五十音、單字本與複習、排行榜，不管哪個方案都能用；會員專區為訂閱者專屬。</p>
           </div>
 
           <div class="hg-plans">
@@ -600,6 +600,7 @@ onBeforeUnmount(() => observers.forEach((o) => o.disconnect()))
                 <div><dt>AI 會話</dt><dd>每天 5 次</dd></div>
                 <div><dt>雲端朗讀</dt><dd>每月約 100 句</dd></div>
                 <div><dt>會話分析</dt><dd>每天 1 份</dd></div>
+                <div><dt>會員專區</dt><dd>—</dd></div>
               </dl>
             </article>
 
@@ -612,6 +613,7 @@ onBeforeUnmount(() => observers.forEach((o) => o.disconnect()))
                 <div><dt>AI 會話</dt><dd>每天 60 次<small>約 4〜6 場完整會話</small></dd></div>
                 <div><dt>雲端朗讀</dt><dd>每月約 1,330 句</dd></div>
                 <div><dt>會話分析</dt><dd>每天 10 份</dd></div>
+                <div><dt>會員專區</dt><dd>可閱覽</dd></div>
               </dl>
             </article>
 
@@ -624,6 +626,7 @@ onBeforeUnmount(() => observers.forEach((o) => o.disconnect()))
                 <div><dt>AI 會話</dt><dd>每天 150 次<small>約 12 場</small></dd></div>
                 <div><dt>雲端朗讀</dt><dd>每月約 3,330 句</dd></div>
                 <div><dt>會話分析</dt><dd>每天 20 份</dd></div>
+                <div><dt>會員專區</dt><dd>可閱覽</dd></div>
               </dl>
             </article>
           </div>
