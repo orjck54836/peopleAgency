@@ -252,3 +252,22 @@ Unsplash License（可免費商用、不強制標示作者）。這批特別確�
 - 會議室那張沒有人，白板上的字極小、無法辨讀；桌上有一張很小的桌卡，距離遠看不出名稱。
 - 椅子那張原本的場景是咖啡店的角落，無招牌、無人臉，拿來當面試的對坐場面。
 - 這次換掉的有：東京街頭的上班族與電車內的乘客（都有可辨識人臉）、擺滿雜誌與飲料的書桌（書名與包裝可辨識）、牆上掛著球場照片的會議室。
+
+## 2026-12-09 新增的四篇（選校、打工度假、履歷、轉職手續）
+
+全部取自 Unsplash（免費授權，非 Unsplash+），下載時以 `w=1600&h=900&fit=crop&crop=entropy` 統一裁成 1600×900。
+
+| 文章 | 檔案 | 攝影者 | 原圖 |
+|------|------|--------|------|
+| 語言學校怎麼選 | `public/images/information/japan-language-school-how-to-choose/1.jpg`（午後光線下的空教室） | Allen Y | https://unsplash.com/photos/empty-classroom-with-desks-and-chairs-by-windows-rkH8YVmjQ4w |
+| 打工度假 | `public/images/information/japan-working-holiday-taiwan/1.jpg`（神奈川湯河原的鄉間車站月台與山景） | Taisia Karaseva | https://unsplash.com/photos/a-train-station-with-mountains-in-the-background-tP3BNP0xD9A |
+| 履歷書與職務経歴書 | `public/images/information/japan-rirekisho-shokumu-keirekisho/1.jpg`（白紙、信封與舊書的平拍） | Lumitar | https://unsplash.com/photos/white-printer-paper-beside-brown-wooden-stick-_-PgxmUaEEw |
+| 轉職的入管手續 | `public/images/information/japan-job-change-immigration-procedures/1.jpg`（京都文化博物館別館的紅磚外觀） | YANGHONG YU | https://unsplash.com/photos/a-building-with-a-street-light-in-front-of-it-CAFuewcYpkI |
+
+備註：
+
+- 教室那張實際拍攝地點在加拿大的大學教室，無人、無招牌，當作通用的教室場景使用。
+- 月台那張是湯河原站附近的在來線月台，無人臉；遠處的站名標示極小。
+- 白紙那張是通用的文具平拍，畫筆上的字極小、不構成品牌識別。
+- 紅磚建築是京都文化博物館別館（舊日本銀行京都支店），公共建築、無商業招牌。
+- 這次換掉的有：擠滿通勤者的月台（多張可辨識人臉）、印著品牌字樣的橡皮擦與筆的桌面平拍、寫滿英文品牌問卷的紙張平拍。
