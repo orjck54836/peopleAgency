@@ -126,7 +126,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-northeast-3-561efd32-c539",
-                "S3Key": "serverless/nuxt-nitro/dev/1796794436954-2026-12-09T05:33:56.954Z/nuxt-nitro.zip"
+                "S3Key": "serverless/nuxt-nitro/dev/1796830888603-2026-12-09T15:41:28.603Z/nuxt-nitro.zip"
               },
               "Handler": ".output/server/index.handler",
               "Runtime": "nodejs22.x",
@@ -155,14 +155,14 @@
               "WebLogGroup"
             ]
           },
-          "WebLambdaVersionqdaAl96bqvrwwh394Wgf8aTEjYqn5F6WqyCFiq1wgM": {
+          "WebLambdaVersionYiaoDcEMQcZvbkVCXIrzD1TmZwD5w6FSolSZCQlbT0w": {
             "Type": "AWS::Lambda::Version",
             "DeletionPolicy": "Retain",
             "Properties": {
               "FunctionName": {
                 "Ref": "WebLambdaFunction"
               },
-              "CodeSha256": "VhYgFANrLfuzGHaTWNU0nfMN+wbXqfjOsxD+oi2ZJDk="
+              "CodeSha256": "/zaMz2eVskqwBvm+jftLonxpDk2iVJEUSJAKwb6YwOk="
             }
           },
           "HttpApi": {
@@ -268,7 +268,7 @@
           "WebLambdaFunctionQualifiedArn": {
             "Description": "Current Lambda function version",
             "Value": {
-              "Ref": "WebLambdaVersionqdaAl96bqvrwwh394Wgf8aTEjYqn5F6WqyCFiq1wgM"
+              "Ref": "WebLambdaVersionYiaoDcEMQcZvbkVCXIrzD1TmZwD5w6FSolSZCQlbT0w"
             },
             "Export": {
               "Name": "sls-nuxt-nitro-dev-WebLambdaFunctionQualifiedArn"
@@ -328,7 +328,7 @@
         "memory": 1024,
         "runtime": "nodejs22.x",
         "vpc": {},
-        "versionLogicalId": "WebLambdaVersionqdaAl96bqvrwwh394Wgf8aTEjYqn5F6WqyCFiq1wgM"
+        "versionLogicalId": "WebLambdaVersionYiaoDcEMQcZvbkVCXIrzD1TmZwD5w6FSolSZCQlbT0w"
       }
     },
     "configValidationMode": "warn",
@@ -350,7 +350,7 @@
         "artifactsS3KeyDirname": "serverless/nuxt-nitro/dev/code-artifacts",
         "deploymentBucket": "serverless-framework-deployments-ap-northeast-3-561efd32-c539",
         "artifact": "/Users/aiden/Desktop/portify/portify/.serverless/nuxt-nitro.zip",
-        "artifactDirectoryName": "serverless/nuxt-nitro/dev/1796794436954-2026-12-09T05:33:56.954Z"
+        "artifactDirectoryName": "serverless/nuxt-nitro/dev/1796830888603-2026-12-09T15:41:28.603Z"
       },
       "functions": {
         "$ref": "$[\"service\"][\"functions\"]"
@@ -362,7 +362,7 @@
     "artifact": "/Users/aiden/Desktop/portify/portify/.serverless/nuxt-nitro.zip"
   },
   "package": {
-    "artifactDirectoryName": "serverless/nuxt-nitro/dev/1796794436954-2026-12-09T05:33:56.954Z",
+    "artifactDirectoryName": "serverless/nuxt-nitro/dev/1796830888603-2026-12-09T15:41:28.603Z",
     "artifact": "nuxt-nitro.zip"
   }
 }
