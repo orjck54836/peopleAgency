@@ -100,7 +100,7 @@
       "Properties": {
         "Code": {
           "S3Bucket": "serverless-framework-deployments-ap-northeast-3-561efd32-c539",
-          "S3Key": "serverless/nuxt-nitro/dev/1796668295986-2026-12-07T18:31:35.986Z/nuxt-nitro.zip"
+          "S3Key": "serverless/nuxt-nitro/dev/1796794436954-2026-12-09T05:33:56.954Z/nuxt-nitro.zip"
         },
         "Handler": ".output/server/index.handler",
         "Runtime": "nodejs22.x",
@@ -129,14 +129,14 @@
         "WebLogGroup"
       ]
     },
-    "WebLambdaVersion6pIOPwZa1H79EsBlvaNnnn5l8qHubS813Zb90Qai0": {
+    "WebLambdaVersionqdaAl96bqvrwwh394Wgf8aTEjYqn5F6WqyCFiq1wgM": {
       "Type": "AWS::Lambda::Version",
       "DeletionPolicy": "Retain",
       "Properties": {
         "FunctionName": {
           "Ref": "WebLambdaFunction"
         },
-        "CodeSha256": "skcVeR/lVJHOOAxGTtR859Ym0IC3FtRCFAX3L46oDAU="
+        "CodeSha256": "VhYgFANrLfuzGHaTWNU0nfMN+wbXqfjOsxD+oi2ZJDk="
       }
     },
     "HttpApi": {
@@ -245,7 +245,7 @@
     "WebLambdaFunctionQualifiedArn": {
       "Description": "Current Lambda function version",
       "Value": {
-        "Ref": "WebLambdaVersion6pIOPwZa1H79EsBlvaNnnn5l8qHubS813Zb90Qai0"
+        "Ref": "WebLambdaVersionqdaAl96bqvrwwh394Wgf8aTEjYqn5F6WqyCFiq1wgM"
       },
       "Export": {
         "Name": "sls-nuxt-nitro-dev-WebLambdaFunctionQualifiedArn"
