@@ -271,3 +271,26 @@ Unsplash License（可免費商用、不強制標示作者）。這批特別確�
 - 白紙那張是通用的文具平拍，畫筆上的字極小、不構成品牌識別。
 - 紅磚建築是京都文化博物館別館（舊日本銀行京都支店），公共建築、無商業招牌。
 - 這次換掉的有：擠滿通勤者的月台（多張可辨識人臉）、印著品牌字樣的橡皮擦與筆的桌面平拍、寫滿英文品牌問卷的紙張平拍。
+
+## 2026-12-13 新增的六篇（EJU、住宿、助詞、雇用形態、昇給、求職管道）
+
+全部取自 Unsplash（免費授權，非 Unsplash+），下載時以 `w=1600&h=900&fit=crop&crop=entropy` 統一裁成 1600×900。
+
+| 文章 | 檔案 | 攝影者 | 原圖 |
+|------|------|--------|------|
+| EJU 攻略 | `public/images/information/japan-eju-guide/1.jpg`（木造階梯教室的座位與講台） | Beau Carpenter | https://unsplash.com/photos/lecture-hall-with-wooden-chairs-kj93W30zuXk |
+| 留學住哪裡 | `public/images/information/japan-student-housing-options/1.jpg`（京都某集合住宅的夜間外廊） | Julien | https://unsplash.com/photos/a-multi-story-apartment-building-illuminated-at-night-GTt1KYDONKM |
+| は和が | `public/images/information/japanese-particles-wa-ga/1.jpg`（附振假名的日文書頁特寫） | MAK | https://unsplash.com/photos/text-es4HkxM7VAk |
+| 雇用形態 | `public/images/information/japan-employment-types/1.jpg`（在文件上方握手，只入鏡到手與衣袖） | Amina Atar | https://unsplash.com/photos/two-people-shaking-hands-over-a-piece-of-paper-4mEyvORkbN0 |
+| 昇給與評價 | `public/images/information/japan-salary-raise-evaluation/1.jpg`（日圓紙鈔與硬幣的特寫） | Franck V. | https://unsplash.com/photos/a-bunch-of-coins-sitting-on-top-of-a-table-0rf8fQjnmAI |
+| 求職管道 | `public/images/information/japan-job-hunting-channels/1.jpg`（指向各個城市的多向路標） | Krisztina Langmajer | https://unsplash.com/photos/a-pole-with-a-bunch-of-signs-on-it-I_fTZJiaox4 |
+
+備註：
+
+- 階梯教室實際拍攝地點在美國的大學，無人、無招牌，當作通用的升學場景。
+- 京都那張集合住宅只有建築外廊與燈光，無人、無招牌。
+- 日文書頁是一般書籍的內文，看不出書名與出版社。
+- 握手那張只入鏡到手與衣袖，沒有臉；桌上文件的字過小無法辨讀。
+- 日圓那張是通用貨幣特寫，不涉及品牌。
+- 路標上是城市名與距離，不是商業招牌。
+- 這次換掉的有：有多家店名與酒造品牌招牌的日本街景、牆上掛著電腦品牌標誌的辦公室、入鏡一名可辨識員工的辦公室俯瞰。
